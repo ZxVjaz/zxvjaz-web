@@ -1,0 +1,67 @@
+.reveal-1 {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+
+.reveal-2 {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+
+.reveal-3 {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards;
+}
+
+.reveal-4 {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.44s forwards;
+}
+
+@keyframes subtleDrift {
+  0% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(-1.2%, -0.8%, 0);
+  }
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-photo,
+  .reveal-1,
+  .reveal-2,
+  .reveal-3,
+  .reveal-4,
+  .cursor-blink {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .gh-btn,
+  .gh-arrow {
+    transition: none;
+  }
+}

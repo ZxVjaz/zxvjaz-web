@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Zenith (ZxVjaz) — personal landing page and GitHub profile." />
+    <meta name="theme-color" content="#070709" />
+    <meta property="og:title" content="Zenith — ZxVjaz" />
+    <meta property="og:description" content="Hey, I'm Zenith. Known in code as ZxVjaz." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>Zenith — ZxVjaz</title>
+  </head>
+  <body>
+    <div class="bg-wrapper" aria-hidden="true">
+      <img
+        src="/src/assets/images/background.jpg"
+        alt=""
+        width="736"
+        height="414"
+        fetchpriority="high"
+        decoding="async"
+        class="bg-photo"
+      />
+    </div>
+
+    <div class="bg-overlay" aria-hidden="true"></div>
+
+    <main
+      class="hero-stage relative z-10 flex min-h-dvh w-full flex-col items-center justify-center px-6 py-8 sm:px-10 md:px-16"
+    >
+      <div class="w-full max-w-xl text-center sm:text-left">
+        <div class="reveal-1 mb-5 flex flex-wrap items-center justify-center gap-3.5 sm:justify-start">
+          <div class="avatar-frame">
+            <img
+              src="/src/assets/images/extra.jpg"
+              alt="Zenith portrait avatar"
+              width="674"
+              height="674"
+              decoding="async"
+              class="avatar-photo"
+            />
+          </div>
+
+          <div
+            class="inline-flex items-center gap-2 rounded-full border border-red-400/20 bg-red-400/5 px-3.5 py-1.5"
+          >
+            <span class="h-1.5 w-1.5 rounded-full bg-red-400" aria-hidden="true"></span>
+            <span class="font-mono text-xs tracking-wider text-red-300/90 sm:text-sm">
+              &gt; init session<span class="cursor-blink" aria-hidden="true"></span>
+            </span>
+          </div>
+        </div>
+
+        <h1 class="reveal-2 hero-title font-bold tracking-tight text-zinc-100">
+          Hey, I'm <span class="text-red-400">Zenith</span>.
+        </h1>
+
+        <p class="reveal-3 hero-subline mt-3.5 text-zinc-300/90 sm:mt-4">
+          Known in code as
+          <code
+            class="font-mono rounded-md border border-red-400/25 bg-red-400/10 px-2.5 py-0.5 text-red-300"
+          >
+            ZxVjaz
+          </code>
+        </p>
+
+        <div class="reveal-4 mt-7 flex flex-wrap items-center justify-center gap-3 sm:mt-8 sm:justify-start">
+          <a
+            href="https://github.com/ZxVjaz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gh-btn"
+          >
+            <svg
+              class="h-5 w-5 text-red-400"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+            <span>GitHub</span>
+            <span class="font-mono text-xs text-zinc-400">@ZxVjaz</span>
+            <span class="sr-only">(opens in a new tab)</span>
+            <svg
+              class="gh-arrow h-4 w-4 text-zinc-400"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 14L14 6M8 6h6v6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
